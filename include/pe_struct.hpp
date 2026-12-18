@@ -9,9 +9,9 @@ Enumeration
 
 namespace PEFormat{
     enum PEFormat : uint16_t {
-        ROM = 0x107,
-        PE32 = 0x10B,
-        PE32Plus = 0x20B
+        ROM = 0x107, // 07 01
+        PE32 = 0x10B, // 0B 01
+        PE32Plus = 0x20B // 0B 02
     };
 }
 
